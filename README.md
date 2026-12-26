@@ -36,8 +36,6 @@ The project combines Python-based data analysis with an interactive dashboard to
 
 ### 1. Dashboard Overview
 
-### 1. Dashboard Overview
-
 [View Dashboard Screenshot](screenshots/Overview%20Dashboard.png)
 
 ### 2. Customer Search
