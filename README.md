@@ -36,7 +36,7 @@ The project combines Python-based data analysis with an interactive dashboard to
 
 ### 1. Dashboard Overview
 
-![Telco Churn Compass Dashboard](screenshots/dashboard-overview.png)
+![Telco Churn Compass Dashboard](screenshots/Overview%20Dashboard.png)
 
 ### 2. Customer Search
 - [Customer Search](screenshots/customer-search.png)
